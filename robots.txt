@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://essen.softwareentwickler.app/sitemap.xml
